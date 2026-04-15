@@ -1,0 +1,17 @@
+[
+  {
+    "email": "alice@company.com",
+    "full_name": "Alice Smith",
+    "password": "Reset@123"
+  },
+  {
+    "email": "bob@company.com",
+    "full_name": "Bob Jones",
+    "password": "Welcome@123"
+  },
+  {
+    "email": "john@company.com",
+    "full_name": "John",
+    "password": "Reset@123"
+  }
+]
